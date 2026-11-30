@@ -8,6 +8,7 @@ import 'package:staapp2025/features/home/ui/home.dart';
 import 'package:staapp2025/features/home/ui/homeblocks.dart';
 import 'package:staapp2025/features/song_requests/ui/song_requests_page.dart';
 import 'package:staapp2025/features/profile/ui/profile_page.dart';
+import 'package:staapp2025/features/tv/ui/tv_page.dart';
 import 'package:provider/provider.dart';
 import 'package:staapp2025/features/auth/auth_service.dart';
 import 'package:staapp2025/features/auth/guard.dart';
@@ -131,6 +132,7 @@ class _HomeScreenState extends State<HomeScreen> {
               // the parent can trigger a refresh on the AnnouncementsBlock.
               HomePage(announcementsKey: _announcementsKey),
               const SongRequestsPage(),
+              const TvPage(),
               const ProfilePage(),
             ];
 
@@ -171,6 +173,7 @@ class _HomeScreenState extends State<HomeScreen> {
               icon: Icon(Icons.music_note),
               label: 'Song Requests',
             ),
+            BottomNavigationBarItem(icon: Icon(Icons.tv), label: 'TV'),
             BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
           ],
         ),

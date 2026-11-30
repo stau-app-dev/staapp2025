@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 // Centralized colors
-// Primary/secondary colors aligned with previous app
-final Color kMaroon = Color(0xFF8D1230); // previous app primary (#8D1230)
-final Color kMaroonAccent = Color(0xFF8D1230);
+// Primary/secondary colors aligned with the updated school brand
+final Color kMaroon = Color(0xFFD81B60); // updated school pink
+final Color kMaroonAccent = Color(0xFFD81B60);
 // Secondary (gold/yellow) from previous app
 final Color kGold = Color(0xFFD8AE1A); // previous app secondary (#D8AE1A)
 final Color kGoldBorder = Color(0xFFB89016); // darker border for the gold
