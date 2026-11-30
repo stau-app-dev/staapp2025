@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 
 // Centralized colors
-// Primary/secondary colors aligned with previous app
-final Color kMaroon = Color(0xFF8D1230); // previous app primary (#8D1230)
-final Color kMaroonAccent = Color(0xFF8D1230);
-// Secondary (gold/yellow) from previous app
-final Color kGold = Color(0xFFD8AE1A); // previous app secondary (#D8AE1A)
-final Color kGoldBorder = Color(0xFFB89016); // darker border for the gold
-final Color kBackground = Color(0xFFF6F6F6);
+// Zeus-inspired school palette: deep blue primary + gold accent
+final Color kMaroon = Color(0xFF123B68); // Zeus blue primary
+final Color kMaroonAccent = Color(0xFF123B68);
+final Color kGold = Color(0xFFCF9D1E); // Zeus gold accent
+final Color kGoldBorder = Color(0xFF9F7A12); // darker border for the gold
+final Color kBackground = Color(0xFFF7F5F1);
 final Color kWhite = Colors.white;
 final Color kTransparent = Colors.transparent;
 
@@ -82,8 +81,8 @@ final TextStyle kVerseText = TextStyle(color: kMaroon, fontSize: 15);
 
 // Progress and grade styles
 final Color kProgressBackground = Color(
-  0xFFFFF3D6,
-); // light warm background matching gold tone
+  0xFFEFE8D6,
+); // light neutral background that complements the blue-and-gold palette
 
 final TextStyle kGradeLabel = TextStyle(
   color: kMaroon,
@@ -122,7 +121,7 @@ const String fontFamilyNormal = 'SourceSansPro';
 // Shadows from old app
 final List<BoxShadow> headerBoxShadow = [
   const BoxShadow(
-    color: Color(0xFF8D1230), // Styles.primary equivalent
+    color: Color(0xFF123B68), // Zeus blue primary
     spreadRadius: 0,
     blurRadius: 5,
     offset: Offset.zero,
