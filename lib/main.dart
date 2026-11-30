@@ -8,6 +8,7 @@ import 'package:staapp2025/features/home/ui/home.dart';
 import 'package:staapp2025/features/home/ui/homeblocks.dart';
 import 'package:staapp2025/features/song_requests/ui/song_requests_page.dart';
 import 'package:staapp2025/features/profile/ui/profile_page.dart';
+import 'package:staapp2025/features/tv/ui/tv_page.dart';
 import 'package:provider/provider.dart';
 import 'package:staapp2025/features/auth/auth_service.dart';
 import 'package:staapp2025/features/auth/guard.dart';
@@ -87,7 +88,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _handleNavigation(int index) async {
-    if (index == 0) {
+    if (index == 0 || index == 1) {
       setState(() {
         _selectedIndex = index;
       });
@@ -130,6 +131,7 @@ class _HomeScreenState extends State<HomeScreen> {
               // HomePage now lives in lib/home.dart and accepts the key so
               // the parent can trigger a refresh on the AnnouncementsBlock.
               HomePage(announcementsKey: _announcementsKey),
+              const TvPage(),
               const SongRequestsPage(),
               const ProfilePage(),
             ];
@@ -159,7 +161,7 @@ class _HomeScreenState extends State<HomeScreen> {
         padding: EdgeInsets.only(bottom: extraBottom),
         child: BottomNavigationBar(
           type: BottomNavigationBarType.fixed,
-          backgroundColor: kMaroon, // sampled maroon
+          backgroundColor: kMaroon, // sampled sky blue
           elevation: extraBottom > 0 ? 0 : 8,
           selectedItemColor: kGold, // sampled gold
           unselectedItemColor: kWhite,
@@ -167,6 +169,7 @@ class _HomeScreenState extends State<HomeScreen> {
           onTap: _onItemTapped,
           items: const [
             BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
+            BottomNavigationBarItem(icon: Icon(Icons.tv), label: 'TV'),
             BottomNavigationBarItem(
               icon: Icon(Icons.music_note),
               label: 'Song Requests',

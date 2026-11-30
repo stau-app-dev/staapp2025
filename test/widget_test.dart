@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:staapp2025/features/home/ui/homeblocks.dart';
+import 'package:staapp2025/features/tv/ui/tv_page.dart';
 
 void main() {
   testWidgets('App builds', (WidgetTester tester) async {
@@ -25,5 +26,13 @@ void main() {
     expect(find.text('Announcements Board'), findsOneWidget);
     // The fallback announcement should be present when network fails.
     expect(find.text('Titans'), findsOneWidget);
+  });
+
+  testWidgets('TV page builds', (WidgetTester tester) async {
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: TvPage())));
+
+    expect(find.byIcon(Icons.tv), findsOneWidget);
+    expect(find.text('TV'), findsOneWidget);
+    expect(find.text('TV content will appear here.'), findsOneWidget);
   });
 }
